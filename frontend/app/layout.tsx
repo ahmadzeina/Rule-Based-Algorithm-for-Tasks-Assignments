@@ -2,6 +2,7 @@ import "./globals.css";
 import type { Metadata } from "next";
 import { Inter } from 'next/font/google';
 import Layout from "@/components/layout/Layout";
+import { Analytics } from '@vercel/analytics/next';
 
 const inter = Inter({ subsets: ['latin'], weight: ['400', '500', '600'], display: 'swap' });
 
@@ -19,6 +20,7 @@ export default function RootLayout({
     <html lang="en" className={inter.className}>
       <body>
         <Layout>{children}</Layout>
+        <Analytics />
       </body>
     </html>
   );
